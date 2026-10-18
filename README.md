@@ -4,6 +4,8 @@
 
 CheckIN is a multi-project developer-intelligence and persistent project-memory workspace. It merges Git evidence, development context, dependency impact, and explainable project intelligence into a project-scoped CheckOUT handoff.
 
+<img width="1275" height="640" alt="CheckIN" src="https://github.com/user-attachments/assets/c91ae1f8-fc30-477a-a3b4-9bacc2a36774" />
+
 ## Run
 
 ```bash
