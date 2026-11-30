@@ -73,7 +73,7 @@ CheckIN addresses this by capturing context at the moment of a check-in, scoring
 ## 4. System Architecture
 
 
-![https://github.com/user-attachments/assets/bfec5708-30e0-4b67-8fb2-723bf129195c]
+![System Architecture](https://github.com/user-attachments/assets/bfec5708-30e0-4b67-8fb2-723bf129195c)
 
 
 ### CheckIN pipeline
