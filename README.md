@@ -72,13 +72,9 @@ CheckIN addresses this by capturing context at the moment of a check-in, scoring
 
 ## 4. System Architecture
 
-```
-Git + Entire context + dependency evidence
-        │
-        ▼
-  DevelopmentEvent  ──►  Storage  ──►  Intelligence  ──►  Project Memory  ──►  Streamlit UI  ──►  CheckOUT
-                       (JSON / Databricks)  (rule-based scores)    (searchable history)
-```
+
+![Uploading CheckIn System Architecture.png…]()
+
 
 ### CheckIN pipeline
 
